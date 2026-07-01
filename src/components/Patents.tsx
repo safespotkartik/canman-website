@@ -3,7 +3,6 @@ import { Reveal } from './Reveal'
 const BULLETS = [
   'Competitors cannot replicate the full-stack architecture.',
   'IP secured across every layer — hardware to application.',
-  'Next frontier: Edge-AI, on-device biometrics.',
 ]
 
 const LAYER_TAGS = ['Hardware', 'Firmware', 'Communication', 'IoT config', 'Application']
@@ -38,12 +37,6 @@ export function Patents() {
                 <span className="patent-tag" key={t}>{t}</span>
               ))}
             </div>
-          </div>
-          <div className="patent-foot">
-            <span className="patent-foot__id">L1 → L5</span>
-            <span className="patent-foot__text">
-              One patent per layer — the architecture is protected end to end.
-            </span>
           </div>
         </Reveal>
       </div>

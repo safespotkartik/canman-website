@@ -1,10 +1,9 @@
 import { Reveal } from './Reveal'
 
 const STATS = [
-  { num: '5', label: 'Granted patents', accent: false },
-  { num: '7+', label: 'Years in operation', accent: false },
   { num: '5', label: 'OS layers owned', accent: false },
-  { num: '2', label: 'Markets served', accent: true },
+  { num: '7+', label: 'Years in operation', accent: false },
+  { num: '5', label: 'Granted patents', accent: true },
 ]
 
 export function Hero() {
