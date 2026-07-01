@@ -45,6 +45,11 @@ export function Contact() {
           </div>
         </div>
 
+        <div className="footer__legal">
+          <a href="terms.html" className="footer__link">Terms of Service</a>
+          <a href="privacy.html" className="footer__link">Privacy Policy</a>
+        </div>
+
         <div className="copyright">
           © 2026 Canman Technologies Pvt. Ltd. — Built in India, for the world.
         </div>
